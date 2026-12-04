@@ -2,7 +2,7 @@
   "ModId": "gbfr.qol.detailedpercentages",
   "ModName": "Detailed SBA & Enemy Percentage",
   "ModAuthor": "Nenkai",
-  "ModVersion": "1.1.0",
+  "ModVersion": "1.1.1",
   "ModDescription": "Display more accurate SBA & Enemy Health percentage.",
   "ModDll": "gbfr.qol.detailedpercentages.dll",
   "ModIcon": "Preview.png",
@@ -56,5 +56,5 @@
     "granblue_fantasy_relink.exe",
     "granblue_fantasy_relink_endless_ragnarok_beta_test.exe"
   ],
-  "ProjectUrl": ""
+  "ProjectUrl": "https://github.com/Nenkai/gbfr.qol.detailedpercentages"
 }

@@ -133,7 +133,9 @@ public unsafe class Mod : ModBase // <= Do not Remove.
         else
         {
             var version = userDefinedParams.GetGameVersion();
-            if (version == GameVersion.RelinkEndlessRagnarok_OpenBeta)
+            if (userDefinedParams.ApplicationVersion == Version.Parse("2.1.1"))
+                signatureGroup = "granblue_fantasy_relink_er_v2.1.1";
+            else if (version == GameVersion.RelinkEndlessRagnarok_OpenBeta)
                 signatureGroup = "granblue_fantasy_relink_open_beta";
             else if (version == GameVersion.RelinkEndlessRagnarok_ClosedBeta)
                 signatureGroup = "granblue_fantasy_relink_closed_beta";
